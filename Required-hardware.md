@@ -7,12 +7,9 @@ In order to use Bullet GCSS, you'll need:
 
 ![image](https://user-images.githubusercontent.com/17026744/104065120-f7af1180-51dd-11eb-8ece-3f3798250c4a.png)
 
-Bullet GCSS was designed to work with INAV. INAV is a Free and Open Source Flight Controller system what works remarkably well on multirotors and fixed 
-wing aircrafts. 
+Bullet GCSS was designed to work with [INAV](https://github.com/iNavFlight/inav). INAV is a Free and Open Source Flight Controller system what works remarkably well on multirotors and fixed wing aircrafts. 
 
-Bullet GCSS do not provide any flying capabilities to the aircraft, this is the role of the Flight Controller.
-
-Bullet GCSS, however, keeps an active communication channel to the Flight Controller, so they can exchange telemetry data and commands.
+Bullet GCSS do not provide any flying capabilities to the aircraft, this is the role of the Flight Controller. Bullet GCSS, however, keeps an active communication channel to the Flight Controller, so they can exchange telemetry data and commands.
 
 ## TTGO T-Call Board
 
