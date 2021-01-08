@@ -1,4 +1,4 @@
-<img src="https://user-images.githubusercontent.com/17026744/103979227-1ff62c00-515c-11eb-922b-a433d89bbf5e.png" alt="Bullet GCSS banner" width="70%" />
+![Banner](https://user-images.githubusercontent.com/17026744/103979227-1ff62c00-515c-11eb-922b-a433d89bbf5e.png)
 
 **Bullet GCSS is a high caliber ground control station system designed for the 21st century lifestyle.**
 
