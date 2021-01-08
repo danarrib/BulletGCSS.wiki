@@ -44,8 +44,8 @@ This page has an EFIS (Electronic Flight Instrument System), a map and an inform
 The UI fetch all the information from the same MQTT Broker that modem uses to send the data, using WebSockets.
 
 ### How can I use it?
-* What do I need?
-* How to configure the modem device?
-* How to install the modem device on my aircraft?
-* How to Host the UI?
-* How to configure the UI?
+* [What do I need?](https://github.com/danarrib/BulletGCSS/wiki/Required-hardware)
+* [How to configure the modem device?](https://github.com/danarrib/BulletGCSS/wiki/Setup-modem)
+* [How to install the modem device on my aircraft?](https://github.com/danarrib/BulletGCSS/wiki/Wiring)
+* [How to Host the UI?](https://github.com/danarrib/BulletGCSS/wiki/Host-the-user-interface)
+* [How to configure the UI?](https://github.com/danarrib/BulletGCSS/wiki/Setup-user-interface)
