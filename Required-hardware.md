@@ -5,7 +5,7 @@ In order to use Bullet GCSS, you'll need:
 
 ## Aircraft
 
-![image](https://user-images.githubusercontent.com/17026744/104065120-f7af1180-51dd-11eb-8ece-3f3798250c4a.png)
+![image](https://user-images.githubusercontent.com/17026744/104070490-c1759000-51e5-11eb-901e-03b07a787455.png)
 
 Bullet GCSS was designed to work with [INAV](https://github.com/iNavFlight/inav). INAV is a Free and Open Source Flight Controller system what works remarkably well on multirotors and fixed wing aircrafts. 
 
@@ -13,7 +13,7 @@ Bullet GCSS do not provide any flying capabilities to the aircraft, this is the 
 
 ## TTGO T-Call Board
 
-![image](https://user-images.githubusercontent.com/17026744/104065311-49579c00-51de-11eb-8955-6b452c52b890.png)
+![image](https://user-images.githubusercontent.com/17026744/104070497-c63a4400-51e5-11eb-8bb7-102ff29219f4.png)
 
 It's an inexpensive prototyping device that contains an ESP32 MCU (Microcontroller Unit), a SIM800L GPRS Modem, and all the necessary electronics and connections to make this two main components work together.
 
@@ -30,3 +30,5 @@ The best way to use the Bullet GCSS is on the SmartPhone. It's convenient to hav
 If you need to use the computer anyway, there's no problem. Bullet GCSS will work just as fine.
 
 Any Android SmartPhone or iPhone should work just fine with Bullet GCSS. The user interface is built in pure HTML5, and it opens inside the Web Browser just as any other regular website. It may be a bit CPU-heavy since it renders a map and a EFIS on the Browser, but it should not be a problem to any modern device (from the last ~4 years).
+
+![iphone_horizontal](https://user-images.githubusercontent.com/17026744/104070702-43fe4f80-51e6-11eb-94ed-70e88d01d129.png)
