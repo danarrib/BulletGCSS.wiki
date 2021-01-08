@@ -10,7 +10,7 @@ Bullet GCSS is a semi-asyncronous GPRS-based ground control station system for I
 
 **It's semi-asyncronous**, because it relies on the MQTT messaging protocol. Aircraft sends telemetry messages to a MQTT Broker on the Internet on a regular interval (default is 1 message per second). And the MQTT Broker sends this messages to the User Interface, which can be a SmartPhone or a PC connected to the Internet.
 
-Low latency is not a priority for Bullet GCSS, it's not intended to allow pilot to manually control the aircraft by it. Instead, it's main purpose is to allow the pilot to know if the aircraft is flying as it should when it's beyond the radio control and video feed range.
+Low latency is not a priority for Bullet GCSS, it's not intended to allow pilot to manually control the aircraft by it. Instead, it's main purpose is to allow the pilot to know if the aircraft is flying as it should when it's beyond the radio control and video feed range, while performing an autonomous flight, like a pre-programmed waypoint mission, or returning to home (RTH) by itself.
 
 **It's GPRS-based**, because it uses a GPRS modem to send the messages over the Internet using the 2G cellular network. Messages sent by the aircraft has, on average, 60 bytes, which means that on the default 1Hz message frequency, a one hour flight should spend less than 300 kilobytes from your data plan.
 
