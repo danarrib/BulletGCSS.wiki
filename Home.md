@@ -10,14 +10,18 @@ Bullet GCSS is a semi-asyncronous internet-based ground control station system f
 
 **It's semi-asyncronous**, because it relies on the MQTT messaging protocol. Aircraft sends telemetry messages to a MQTT Broker on the Internet on a regular interval (default is 1 message per second). And the MQTT Broker sends this messages to the User Interface, which can be a SmartPhone or a PC connected to the Internet.
 
-Low latency is not a priority for Bullet GCSS, it's not intended to allow pilot to manually control the aircraft by it. Instead, it's main purpose is to allow the pilot to know if the aircraft is flying as it should when it's beyond the radio control and video feed range, while performing an autonomous flight, like a pre-programmed waypoint mission, or returning to home (RTH) by itself.
-
 **It's internet-based**, because it uses a GPRS modem to send the messages over the Internet using the 2G cellular network. Messages sent by the aircraft has, on average, 60 bytes, which means that on the default 1Hz message frequency, a one hour flight should spend less than 300 kilobytes from your data plan.
 
-## How it works?
+### But how about the latency?
+
+Latency will depend mostly on the update frequency. For the default 1Hz setting, it'll be ~1 second of latency.
+
+**Low latency is not the first priority of Bullet GCSS**, it's not intended to allow pilot to manually control the aircraft by it. Instead, it's main purpose is to allow the pilot to know if the aircraft is flying as it should when it's beyond the radio control and video feed range, while performing an autonomous flight, like a pre-programmed waypoint mission, or returning to home (RTH) by itself.
+
+### How it works?
 There are two fundamental parts on Bullet GCSS: The **Modem** and the **User Interface (UI)**.
 
-### Modem
+#### Modem
 <img src="https://user-images.githubusercontent.com/17026744/103963263-8fa5f000-5137-11eb-8240-86cc32e3aefc.png" alt="Bullet GCSS banner" width="35%" align="right" />
 
 Modem is a **[TTGO T-Call Board](https://www.banggood.com/custlink/DDvySdDajK)**. It's a prototyping single board that contains an ESP32 Microcontroller Unit (MCU) and a SIM800L module, which is a GPRS Modem.
@@ -27,7 +31,8 @@ The board must be connected to the Flight Controller board (running [INAV](https
 Program that runs on the ESP32 MCU (Firmware) talks to the Flight Controller board to get all the telemetry data that will be presented to the user.
 
 Then, the firmware sends this data to a MQTT Broker on the Internet. This Broker will be the central data exchange point between the aircraft and the user.
-### User Interface (UI)
+
+#### User Interface (UI)
 
 <img src="https://user-images.githubusercontent.com/17026744/103963170-62f1d880-5137-11eb-80bc-be0e77b52497.png" alt="Bullet GCSS banner" width="50%" align="right" />
 
@@ -38,7 +43,7 @@ This page has an EFIS (Electronic Flight Instrument System), a map and an inform
 
 The UI fetch all the information from the same MQTT Broker that modem uses to send the data, using WebSockets.
 
-## How can I use it?
+### How can I use it?
 * What do I need?
 * How to configure the modem device?
 * How to install the modem device on my aircraft?
