@@ -1,4 +1,4 @@
-<img src="https://user-images.githubusercontent.com/17026744/103979227-1ff62c00-515c-11eb-922b-a433d89bbf5e.png" alt="Bullet GCSS banner" width="50%" align="right" />
+<img src="https://user-images.githubusercontent.com/17026744/103979227-1ff62c00-515c-11eb-922b-a433d89bbf5e.png" alt="Bullet GCSS banner" width="70%" />
 
 **Bullet GCSS is a high caliber ground control station system designed for the 21st century lifestyle.**
 
@@ -18,7 +18,7 @@ Low latency is not a priority for Bullet GCSS, it's not intended to allow pilot 
 There are two fundamental parts on Bullet GCSS: The **Modem** and the **User Interface (UI)**.
 
 ### Modem
-<img src="https://user-images.githubusercontent.com/17026744/103963263-8fa5f000-5137-11eb-8240-86cc32e3aefc.png" alt="Bullet GCSS banner" width="25%" align="right" />
+<img src="https://user-images.githubusercontent.com/17026744/103963263-8fa5f000-5137-11eb-8240-86cc32e3aefc.png" alt="Bullet GCSS banner" width="35%" align="right" />
 
 Modem is a **[TTGO T-Call Board](https://www.banggood.com/custlink/DDvySdDajK)**. It's a prototyping single board that contains an ESP32 Microcontroller Unit (MCU) and a SIM800L module, which is a GPRS Modem.
 
@@ -29,7 +29,7 @@ Program that runs on the ESP32 MCU (Firmware) talks to the Flight Controller boa
 Then, the firmware sends this data to a MQTT Broker on the Internet. This Broker will be the central data exchange point between the aircraft and the user.
 ### User Interface (UI)
 
-<img src="https://user-images.githubusercontent.com/17026744/103963170-62f1d880-5137-11eb-80bc-be0e77b52497.png" alt="Bullet GCSS banner" width="40%" align="right" />
+<img src="https://user-images.githubusercontent.com/17026744/103963170-62f1d880-5137-11eb-80bc-be0e77b52497.png" alt="Bullet GCSS banner" width="50%" align="right" />
 
 The UI is a single HTML page, that can be hosted on any web server. It doesn't require any special server side structure, there are no database, no server side scripts or programs, just a simple basic web server will be enough. If running on a PC, you can just open the HTML directly, without hosting it on any server.
 
