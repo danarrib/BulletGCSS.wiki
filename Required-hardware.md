@@ -30,6 +30,6 @@ SIM800L is a Quad-band GPRS Modem, capable of connecting to a cellular network a
 
 The best way to use the Bullet GCSS is on the SmartPhone. It's convenient to have a small screen near the control radio, so the pilot can easily see the telemetry data from the aircraft. SmartPhone also provides it's own location to the Bullet GCSS. A computer is bucky and a lot more difficult to deal piece of hardware, specially at a remote location without grid power and internet connection.
 
-If you needto use it on the computer, there's no problem, Bullet GCSS will work just as fine.
+If you need to use the computer anyway, there's no problem. Bullet GCSS will work just as fine.
 
 Any Android SmartPhone or iPhone should work just fine with Bullet GCSS. The user interface is built in pure HTML5, and it opens inside the Web Browser just as any other regular website. It may be a bit CPU-heavy since it renders a map and a EFIS on the Browser, but it should not be a problem to any modern device (from the last ~4 years).
