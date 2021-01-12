@@ -2,7 +2,7 @@ Bullet GCSS is an **Internet-based** ground control station system, which means 
 
 ![Network-Diagram](https://user-images.githubusercontent.com/17026744/104266799-21329c00-546f-11eb-8683-f210ffe56ae3.png)
 
-The quick answer to that question is: **Around 500 KB per hour**, using the default settings.
+The quick answer to that question is: **Around 230 KB per hour**, using the default settings.
 
 But to understand this number, you have to know how Bullet GCSS works.
 
