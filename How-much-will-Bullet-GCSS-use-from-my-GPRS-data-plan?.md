@@ -1,14 +1,16 @@
-Bullet GCSS is a Internet-based ground control station system, which means that both the aircraft and the pilot needs to be connected to the internet.
+Bullet GCSS is an **Internet-based** ground control station system, which means that both the aircraft and the pilot needs to be connected to the internet.
 
 ![Network-Diagram](https://user-images.githubusercontent.com/17026744/104266799-21329c00-546f-11eb-8683-f210ffe56ae3.png)
 
-The quick answer to that question is: **Around 250 KB per hour**, using the default settings.
+The quick answer to that question is: **Around 500 KB per hour**, using the default settings.
 
 But to understand this number, you have to know how Bullet GCSS works.
 
-Bullet GCSS sends "messages" to the MQTT broker on a regular interval. The default interval for standard telemetry messages is 2 seconds, which means that every 2 seconds, the **modem device** will send this message type.
+Bullet GCSS sends "messages" to the MQTT broker on a regular interval. The default interval for standard telemetry messages is 2 seconds, which means that every 2 seconds, the aircraft will send this message type.
 
-Additionally, at every 30 standard messages, it'll send one message for each waypoint loaded on a mission, which means that, if there's a mission loaded on INAV, every 60 seconds (standard telemetry message interval * 30) the **modem device** will send one message for each waypoint. If you have 10 waypoints, it'll send 10 messages, one after the other. Also, it'll send one additional message for the home point, and another addicional message if the mission ends with a RTH command.
+Additionally, at every 30 standard messages, it will also send one additional message for each waypoint loaded on a mission, which means that, if there's a mission loaded on INAV, every 60 seconds (standard telemetry message interval * 30) the aircraft will send one message for each waypoint. If you have a mission with 10 waypoints, it'll send 10 messages, all of them at same time (no delay between messages). 
+
+Also, it'll send one additional message for the home point, and another additional message if the mission ends with a RTH command.
 
 Ok, so for now we have:
 - One message every 2 seconds (30 messages per minute)
@@ -40,5 +42,24 @@ You can change this to 1 second, or even less... But don't go too fast on this, 
 
 ### Waypoint messages
 
-Every 30 standard messages, the modem device will send the entire loaded mission (if any). Each waypoint will take an average of 50 bytes. So if you have 10 waypoints, you can expect another 500 bytes per minute on the default setting. Which gives another 30KB per hour.
+Every 30 standard messages, the modem device will send the entire loaded mission (if any). Each waypoint will take an average of 50 bytes. 
+It'll also send the home point waypoint. If your waypoint mission ends with a RTH command, it'll send another message for this.
 
+So if you have 10 waypoints, you can expect another 600~700 bytes per minute on the default setting. Which gives another 35KB per hour.
+
+### MQTT Protocol overhead
+
+But the messages from Bullet GCSS are not the only data that goes thru the network. The messages itself are wrapped into a MQTT request, and the MQTT protocol adds significant amount of data. Also, the MQTT protocol itself relies on the TCP protocol, which also adds some overhead. So the final data usage will be slightly bigger. Let's take a look:
+
+Data usage for transmitting aircraft telemetry for one hour with a 10-waypoint mission loaded 
+- 1800 standard messages (110 bytes each)
+- 720 waypoint messages (50 bytes each)
+
+| Activity | Bullet GCSS | MQTT | TCP | Total
+|--|--|--|--|--|
+| TCP Connect |  |  | 96 | 96 bytes
+| MQTT Connect |  | 64 | 128 | 192 bytes
+| MQTT Heartbeat |  | 4 | 96 | 100 bytes
+| Bullet Std messages | 198000 | 15 | 64 | 198079 bytes
+| Bullet Wp messages | 36000 | 15 | 64 | 36079 bytes
+| **Total data per hour** |  |  |  | **234546 bytes** (229 KB)
