@@ -42,4 +42,7 @@ Another solution is to use another battery just for the module. It has a 1S batt
 
 ![Battery-power-TTGO-T-Call](https://user-images.githubusercontent.com/17026744/104490830-20555380-55b0-11eb-9d97-3cc9a9bb45a0.jpg)
 
-The TTGO T-Call board even has a power management circuit! So you can charge its battery using the USB-C connector. It also provides over-charge and over-discharge protection for the battery.
+The TTGO T-Call board even has a power management circuit! So you can charge its battery using the USB-C connector. It also provides over-charge and over-discharge protection for the battery. 
+
+But be advised: **Bullet GCSS DOES NOT HANDLE ANY BATTERY ASPECT**. There's no code that interacts with the IP5306 or AXP192 power management chips on Bullet GCSS.
+
