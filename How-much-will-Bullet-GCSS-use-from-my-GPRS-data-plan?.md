@@ -63,3 +63,5 @@ Data usage for transmitting aircraft telemetry for one hour with a 10-waypoint m
 | Bullet Std messages | 396000 | 15 | 64 | 396079 bytes
 | Bullet Wp messages | 72000 | 15 | 64 | 72079 bytes
 | **Total data per hour** |  |  |  | **468158 bytes** (468 KB)
+
+Also, you have to remember that every message sent by the aircraft will be received by the SmartPhone, so the same amout of data will be used on the SmartPhone too.
