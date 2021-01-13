@@ -22,16 +22,24 @@ On this example, T-Call board is wired to a Matek F405-Wing Flight Controller us
 - 5V pin from module connects to a 5V pin on the FC
 
 If you choose another UART instead the UART1, you need to change the pins to the corresponding number of the UART...
-- If you choose UART3, then the pins are RX3 and RX3
+- If you choose UART3, then the pins are RX3 and TX3
 - If you choose UART4, then pins are RX4 and TX4
 - And so on...
 
 ## Considerations about power
 
-The TTGO T-Call module draws a considerable amount of power. It can draw up to 2 amps during the transmission. It WILL NOT WORK if powered only by the USB connection... So if it's not working on your bench tests, be aware of that.
+The TTGO T-Call module draws a considerable amount of power when transmitting thru the 2G cellular network. It can draw up to 2 amps during the transmission. **It WILL NOT WORK if powered only by the USB connection**. So if it's not working on your bench tests, be aware of that.
+
+WiFi works fine by USB power, so it's ok for bench tests. Only the 2G modem requires more power.
 
 That's why it's important to connect a good power source for it. Matek F405-Wing has a beefy 5V power regulator, so it will power the module without any problems as long as there isn't any other power-hungry device connected to this same 5V line.
 
 Other flight controllers may not be able to power the module. In this case, you have to add a dedicated power regulator for the module. It must be able to provide 5V and 2 Amps reliably.
 
-Another solution is to use another battery just for the module. It has a 1S battery connection on the back side. I don't like this solution too much because it adds another battery to manage. But if you prefer go this way, just don't wire the 5V connection (but keep the GND!!!) and you'll be fine. This module even has a power management circuit, so you can charge the battery using it's USB connector.
+![MatekF405-Std-Wiring-Diagram](https://user-images.githubusercontent.com/17026744/104489130-0c105700-55ae-11eb-9225-0a207110eb04.jpg)
+
+Another solution is to use another battery just for the module. It has a 1S battery connection on the back side. I don't like this solution too much because it adds another battery to manage. But if you prefer go this way, just don't wire the 5V connection (but keep the GND!!!) and you'll be fine. 
+
+![Battery-power-TTGO-T-Call](https://user-images.githubusercontent.com/17026744/104490830-20555380-55b0-11eb-9d97-3cc9a9bb45a0.jpg)
+
+The TTGO T-Call board even has a power management circuit! So you can charge its battery using the USB-C connector. It also provides over-charge and over-discharge protection for the battery.
