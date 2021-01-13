@@ -4,8 +4,6 @@
 
 ## Welcome to the Bullet GCSS wiki!
 
-**This is a Work in progress! It's not ready for consistent use. Be advised!**
-
 Bullet GCSS is a semi-asyncronous internet-based ground control station system for INAV-Based UAVs.
 
 **It's semi-asyncronous**, because it relies on the MQTT messaging protocol. Aircraft sends telemetry messages to a MQTT Broker on the Internet on a regular interval (default is 1 message per second). And the MQTT Broker sends this messages to the User Interface, which can be a SmartPhone or a PC connected to the Internet.
