@@ -69,13 +69,21 @@ Click on the `Config.h` tab to see the settings.
 
 Every line on this file leads to a necessary setting that you need to choose. 
 
+#### Use WiFi or GPRS
+
 `#define USE_WIFI` - Tells the program if you want to use WiFi or GPRS. Use WiFi for bench tests, this way you don't need a GSM Sim Card or a Data plan. But for "actual" flight, you have to comment this line by adding two slashed at the beggining, like this: `// #define USE_WIFI`.
 
 WiFi details can be provided on the `ssid` and `password` variables.
 
+#### MQTT settings
+
 MQTT Broker details must be provided too. There's a specific topic for this subject [here](https://github.com/danarrib/BulletGCSS/wiki/Find-MQTT-Broker).
 
+#### Pooling settings
+
 Polling settings tells to Bullet GCSS how frequently it needs to pool the telemetry from Flight Controller and send the messages to the Broker. The standard is 1000 (milliseconds), which is 1 second. You can increase it to a bigger number if you want it to be slower and transmits less, or to a smaller number if you want it to be faster and spend more from your data plan. Check [this topic](https://github.com/danarrib/BulletGCSS/wiki/How-much-will-Bullet-GCSS-use-from-my-GPRS-data-plan%3F) to know about it. If you are not sure what value to use, just keep the default 1000, it'll work just fine.
+
+#### GSM details
 
 Next, there are the GSM details. You need to find the correct APN, user and password for the grps connection. It'll depend on your local cellular carrier. 
 
