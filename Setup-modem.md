@@ -71,7 +71,7 @@ Every line on this file leads to a necessary setting that you need to choose.
 
 #### Use WiFi or GPRS
 
-`#define USE_WIFI` - Tells the program if you want to use WiFi or GPRS. Use WiFi for bench tests, this way you don't need a GSM Sim Card or a Data plan. But for "actual" flight, you have to comment this line by adding two slashed at the beggining, like this: `// #define USE_WIFI`.
+`#define USE_WIFI` - Tells the program if you want to use WiFi or GPRS. Use WiFi for bench tests, this way you don't need a GSM Sim Card or a Data plan. But for "actual" flight, you have to comment this line by adding two slashes at the beginning, like this: `// #define USE_WIFI`.
 
 WiFi details can be provided on the `ssid` and `password` variables.
 
