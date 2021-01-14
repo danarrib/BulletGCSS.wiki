@@ -4,7 +4,7 @@ The Bullet GCSS User Interface (UI) needs to be hosted somewhere on the Internet
 
 ### Short answer
 
-**You don't have to**. It's already hosted by FPV Sampa: Just go to [https://bulletgcss.fpvsampa.com/basicui.html](https://bulletgcss.fpvsampa.com/basicui.html) and use it from there. It's free and safe.
+**You don't have to**. It's already hosted by FPV Sampa: Just go to [https://bulletgcss.fpvsampa.com/](https://bulletgcss.fpvsampa.com/) and use it from there. It's free and safe.
 
 ![Deploy BulletGCSS UI on FPV Sampa](https://github.com/danarrib/BulletGCSS/workflows/Deploy%20BulletGCSS%20UI%20on%20FPV%20Sampa/badge.svg)
 
