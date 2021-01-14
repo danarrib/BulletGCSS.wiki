@@ -2,13 +2,13 @@ The MQTT Broker is the central point between the aircraft and the user. The mode
 
 ![Network-Diagram](https://user-images.githubusercontent.com/17026744/104266799-21329c00-546f-11eb-8683-f210ffe56ae3.png)
 
-### What is MQTT ?
+## What is MQTT ?
 
 The MQTT is a lightweight messaging protocol designed for IoT devices (Internet of Things). It is designed as an extremely lightweight publish/subscribe messaging transport that is ideal for connecting remote devices with a small code footprint and minimal network bandwidth. If you want to know more about MQTT protocol, check it's [official website](https://mqtt.org/).
 
 The MQTT Broker is a pre-requisite for Bullet GCSS, so you need to get access to one in order to use the system.
 
-### What is the MQTT Broker used by Bullet GCSS?
+## What is the MQTT Broker used by Bullet GCSS?
 
 There are some free (public or private) MQTT Brokers provided by different companies, with different levels of reliability. There are also paid ones, with different price ranges and capabilities.
 
@@ -16,7 +16,7 @@ You can also host your own MQTT Broker if you have a server somewhere over the I
 
 By default, Bullet GCSS uses the service provided for free by [EQM](https://www.emqx.io/), the EMQ X Cloud, which works fine most of the time. To connect to this Broker, just use the following details:
 
-#### On the modem device:
+### On the modem device:
 
 To change the MQTT parameters on the modem, edit the `Config.h` file before [flashing the firmware](https://github.com/danarrib/BulletGCSS/wiki/Setup-modem).
 
@@ -28,7 +28,7 @@ To change the MQTT parameters on the modem, edit the `Config.h` file before [fla
 * Password: (any password will work)
 * Topic: (any topic that was at least 3 levels. Example: `bulletgcss/uavs/myaircraftname`)
 
-#### On the User Interface:
+### On the User Interface:
 
 To change the MQTT parameters on the UI, click on the _gear_ icon on the top of the screen, and choose the _Broker settings_ option.
 
@@ -49,7 +49,7 @@ As you may noticed, this is a public broker, which means that your aircraft will
 
 > Note: For now, Bullet GCSS doesn't control the aircraft, so there's no risk of someone interfering on the actual flight.
 
-#### What if I want to use another MQTT broker provider?
+## What if I want to use another MQTT broker provider?
 
 You're highly encouraged to do so. You can subscribe to any service provider that offers you a MQTT broker service. Here are the requirements:
 * MQTT Broker hostname (or IP address)
@@ -63,7 +63,7 @@ You're highly encouraged to do so. You can subscribe to any service provider tha
 
 Bullet GCSS doesn't sends ANY data outside the UI. So you don't need to worry about it sending your connection details to anyone.
 
-#### How to find MQTT providers?
+## How to find MQTT providers?
 
 Easiest way is just Google for "Hosted MQTT Broker". It'll give lots of results. I can't recommend any since I do not use any other than the one above.
 
