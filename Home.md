@@ -57,7 +57,7 @@ The UI fetch all the information from the same MQTT Broker that modem uses to se
 
 There's a Bullet GCSS UI hosted by FPV Sampa, which you can use free of charge. It has a continuous integration with the `master` branch of this repository, so every time the `master` branch is updated, the UI will be automatically updated on this address.
 
-[https://bulletgcss.fpvsampa.com/basicui.html](https://bulletgcss.fpvsampa.com/basicui.html)
+[https://bulletgcss.fpvsampa.com/](https://bulletgcss.fpvsampa.com/)
 
 However, it will not show any data if there's no aircraft broadcasting on the default topic. It's nice to see anyway.
 
