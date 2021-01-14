@@ -2,6 +2,8 @@
 
 **Bullet GCSS is a high caliber ground control station system designed for the 21st century lifestyle.**
 
+[Thread on RCGroups](https://www.rcgroups.com/forums/showthread.php?3804715-Bullet-GCSS-Semi-asynchronous-internet-based-ground-control-station-system)
+
 ## Welcome to the Bullet GCSS wiki!
 
 Bullet GCSS is a semi-asynchronous internet-based ground control station system for INAV-Based UAVs.
