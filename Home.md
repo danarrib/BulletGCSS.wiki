@@ -43,9 +43,16 @@ This page has an EFIS (Electronic Flight Instrument System), a map and an inform
 The UI fetch all the information from the same MQTT Broker that modem uses to send the data, using WebSockets.
 
 ### How can I use it?
+
 * [What do I need?](https://github.com/danarrib/BulletGCSS/wiki/Required-hardware)
 * [How to configure the modem device?](https://github.com/danarrib/BulletGCSS/wiki/Setup-modem)
 * [How to install the modem device on my aircraft?](https://github.com/danarrib/BulletGCSS/wiki/Wiring)
 * [How to Host the UI?](https://github.com/danarrib/BulletGCSS/wiki/Host-the-user-interface)
 * [How to configure the UI?](https://github.com/danarrib/BulletGCSS/wiki/Setup-user-interface)
 * [How to find a MQTT Broker](https://github.com/danarrib/BulletGCSS/wiki/Find-a-MQTT-Broker)
+
+### Can I see it?
+
+There's a Bullet GCSS hosted by FPV Sampa, which you can use free of charge. It has a continuous integration with the `master` branch of this repository, so every time the `master` branch is updated, the UI will be automatically updated on this address.
+
+[https://gcss.fpvsampa.com/basicui.html](https://gcss.fpvsampa.com/basicui.html)
