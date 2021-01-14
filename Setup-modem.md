@@ -77,7 +77,7 @@ WiFi details can be provided on the `ssid` and `password` variables. `ssid` is t
 
 #### MQTT settings
 
-MQTT Broker details must be provided too. There's a specific topic for this subject [here](https://github.com/danarrib/BulletGCSS/wiki/Find-MQTT-Broker).
+MQTT Broker details must be provided too. There's a specific topic for this subject [here](https://github.com/danarrib/BulletGCSS/wiki/Find-a-MQTT-Broker).
 
 #### Pooling settings
 
