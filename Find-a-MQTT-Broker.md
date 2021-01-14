@@ -52,11 +52,18 @@ As you may noticed, this is a public broker, which means that your aircraft will
 #### What if I want to use another MQTT broker provider?
 
 You're highly encouraged to do so. You can subscribe to any service provider that offers you a MQTT broker service. Here are the requirements:
-* MQTT Broker hostname (or IP address).
+* MQTT Broker hostname (or IP address)
 * Port for non-encrypted communication (used on the modem)
 * Port for encrypted (TLS) WebSockets communication (used on the UI)
-* Username
-* Password
+* Username and Password for both modem and UI
 * Instructions on topic structure (if there are any constrains about that)
+* Being able to handle ~5000 messages per hour per aircraft (around 500KB per hour) *** 
+
+> *** This numbers refers to the default settings of Bullet GCSS (1 message per second). This is an incredible low number of messages. MQTT protocol is designed to handle millions of messages per minute.
 
 Bullet GCSS doesn't sends ANY data outside the UI. So you don't need to worry about it sending your connection details to anyone.
+
+#### How to find MQTT providers?
+
+Easiest way is just Google for "Hosted MQTT Broker". It'll give lots of results. I can't recommend any since I do not use any other than the one above.
+
