@@ -14,3 +14,8 @@ Bullet GCSS UI is a simple HTML page, with some Javascript files and libraries a
 
 So, basically, **any web hosting** will be able to host Bullet GCSS UI. There are lots of free and paid hosting companies out there for you to choose.
 
+To host it, just copy the entire "UI" directory from this repository to your web hosting environment. Then, open the "basicui.html" file from there.
+
+That's all. Simple, right?
+
+But wait, there's a catch: If you're using a MQTT Broker that use TLS for WebSockets connection (and you really should use it), then you have to host the UI in a http**s** (secure) environment. Your hosting company probably knows how to do it.
