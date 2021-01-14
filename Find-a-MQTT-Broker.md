@@ -45,9 +45,9 @@ Settings will be saved on your device, so next time you open Bullet GCSS, it'll 
 
 As you may noticed, this is a public broker, which means that your aircraft will send the flight telemetry to a place where anyone can read. Also, other people can even send messages to this same topic. This messages will be sent to the UI running on your SmartPhone and may show you incorrect telemetry data. 
 
-> Note: For now, Bullet GCSS doesn't control the aircraft, so there's no risk of someone interfering on the actual flight.
-
 **If privacy is a concern for you, then you should NOT use public brokers.**
+
+> Note: For now, Bullet GCSS doesn't control the aircraft, so there's no risk of someone interfering on the actual flight.
 
 #### What if I want to use another MQTT broker provider?
 
