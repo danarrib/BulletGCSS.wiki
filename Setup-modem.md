@@ -73,7 +73,7 @@ Every line on this file leads to a necessary setting that you need to choose.
 
 `#define USE_WIFI` - Tells the program if you want to use WiFi or GPRS. Use WiFi for bench tests, this way you don't need a GSM Sim Card or a Data plan. But for "actual" flight, you have to comment this line by adding two slashes at the beginning, like this: `// #define USE_WIFI`.
 
-WiFi details can be provided on the `ssid` and `password` variables.
+WiFi details can be provided on the `ssid` and `password` variables. `ssid` is the WiFi network name, and `password` is the password to connect to this network. Note: ESP32 can only connect to 2.4Ghz WiFi networks.
 
 #### MQTT settings
 
