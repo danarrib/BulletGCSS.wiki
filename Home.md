@@ -57,6 +57,6 @@ There's a Bullet GCSS UI hosted by FPV Sampa, which you can use free of charge. 
 
 [https://gcss.fpvsampa.com/basicui.html](https://gcss.fpvsampa.com/basicui.html)
 
-However, it will not show any data if there's no aircraft broadcasting on the default topic. 
+However, it will not show any data if there's no aircraft broadcasting on the default topic. It's nice to see anyway.
 
-It's nice to see anyway.
+If you already set your modem up, you can use this UI and configure it to use for your particular settings.
