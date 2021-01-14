@@ -14,7 +14,7 @@ There are some free (public or private) MQTT Brokers provided by different compa
 
 You can also host your own MQTT Broker if you have a server somewhere over the Internet, there are plenty of free and paid software that you can use for this. [Check out this list](https://mqtt.org/software/) if you're interested in host your own MQTT Broker.
 
-By default, Bullet GCSS uses the service provided for free by EMQ, the EMQ X Cloud, which works fine most of the time. To connect to this Broker, just use the following details:
+By default, Bullet GCSS uses the service provided for free by [EQM](https://www.emqx.io/), the EMQ X Cloud, which works fine most of the time. To connect to this Broker, just use the following details:
 
 #### On the modem device:
 
