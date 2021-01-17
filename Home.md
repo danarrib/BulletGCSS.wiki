@@ -48,7 +48,7 @@ The UI fetch all the information from the same MQTT Broker that modem uses to se
 * [How to configure the modem device?](https://github.com/danarrib/BulletGCSS/wiki/Setup-modem)
 * [How to install the modem device on my aircraft?](https://github.com/danarrib/BulletGCSS/wiki/Wiring)
 * [How to Host the UI?](https://github.com/danarrib/BulletGCSS/wiki/Host-the-user-interface)
-* [How to configure the UI?](https://github.com/danarrib/BulletGCSS/wiki/Setup-user-interface)
+* [How to configure the UI?](https://github.com/danarrib/BulletGCSS/wiki/User-interface)
 * [How to find a MQTT Broker](https://github.com/danarrib/BulletGCSS/wiki/Find-a-MQTT-Broker)
 
 ### Can I see it?
