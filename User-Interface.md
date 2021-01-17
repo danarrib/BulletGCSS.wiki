@@ -59,7 +59,7 @@ Shows the health of the aircraft GPS sensor. A bad GPS reception means that airc
 Broken | Bad | Poor | Good
 -- | -- | -- | --
 <img src="https://user-images.githubusercontent.com/17026744/104827632-9ff85200-583e-11eb-92cd-8f3cf97c6c5e.png" width="100"> | <img src="https://user-images.githubusercontent.com/17026744/104827631-9f5fbb80-583e-11eb-9e00-2936fdf7760c.png" width="100"> | <img src="https://user-images.githubusercontent.com/17026744/104827634-a090e880-583e-11eb-97d3-f9b02fc0ae7f.png" width="100"> | <img src="https://user-images.githubusercontent.com/17026744/104827633-a090e880-583e-11eb-806e-e187e01cca45.png" width="100">
-HDOP = 0 or > 5, means that there's no position at all | Less than 7 satellites, but there's 3D fix. It's flyable, but it's dangerously close to the unflyable edge. | Between 8 and 10 satellites, it's ok to fly, but precision can be not as great. | 11 sats or more, good GPS reception.
+HDOP = 0 or > 5, means that there's no position at all | Less than 7 satellites, but there's 3D fix. It's flyable, but it's dangerously close to the unflyable edge. | Between 8 and 10 satellites, it's ok to fly, but precision can be not as great. | 11 satellites or more, good GPS reception.
 
 #### Aircraft Hardware Health
 
@@ -68,7 +68,7 @@ It's a two-state indicator that shows the overall aircraft health.
 Bad | Good
 -- | --
 <img src="https://user-images.githubusercontent.com/17026744/104827702-74299c00-583f-11eb-9ffd-33fb4d256c91.png" width="100"> | <img src="https://user-images.githubusercontent.com/17026744/104827701-73910580-583f-11eb-9c03-c7ec916f7f7e.png" width="100">
-Means that there's some hardware error on the aircraft. Maybe a sensor is missing or not powered, or some calibration that was not done properly. Aircraft probably will not arm on that condition. | Hardware health is good
+Means that there's some hardware error on the aircraft. Maybe a sensor is missing or not powered, or some calibration that was not done properly. Aircraft probably will not arm on that condition. | Hardware health is good, all sensors are working fine.
 
 ### Information Panel
 
