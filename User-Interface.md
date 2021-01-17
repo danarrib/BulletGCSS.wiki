@@ -173,15 +173,40 @@ Aircraft will update this timers only each minute, and UI will keep counting the
 
 ### Map
 
+The map takes a big portion of the screen. On the map, you can see:
+
+![Map](https://user-images.githubusercontent.com/17026744/104850821-12654280-58d0-11eb-9d26-77285d12d1cd.png)
+
 #### Home point
+
+<img src="https://user-images.githubusercontent.com/17026744/104850455-f8c2fb80-58cd-11eb-87c0-18ddc5ba7627.png" width="100">
+
+The little green house icon is the home point location (as set by INAV).
 
 #### Mission Waypoints
 
+Grey | Green | Blue
+-- | -- | --
+<img src="https://user-images.githubusercontent.com/17026744/104850395-9407a100-58cd-11eb-9d9a-0d70440faadb.png" width="100"> | <img src="https://user-images.githubusercontent.com/17026744/104850396-9407a100-58cd-11eb-8fb4-205e38a1cd3d.png" width="100"> | <img src="https://user-images.githubusercontent.com/17026744/104850394-92d67400-58cd-11eb-9883-e3fb6c0fbd6e.png" width="100">
+Past waypoints | Current waypoint | Next waypoints
+
 #### User location
+
+<img src="https://user-images.githubusercontent.com/17026744/104850729-9a971800-58cf-11eb-8df2-dbd8d31242d2.png" width="100">
+
+Shows the user location and heading on the map.
 
 #### Aircraft
 
+<img src="https://user-images.githubusercontent.com/17026744/104850757-bdc1c780-58cf-11eb-8251-9eb3d1f945f6.png" width="100">
+
+Shows the aircraft location and heading on the map.
+
 ### EFIS
+
+![image](https://user-images.githubusercontent.com/17026744/104850854-450f3b00-58d0-11eb-8e4b-22d5e69e6a59.png)
+
+The Electronic Flight Information System shows the aircraft most important attitude information.
 
 #### Artificial Horizon
 
