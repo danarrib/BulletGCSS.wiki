@@ -1,6 +1,8 @@
 The User Interface (UI) is the part of Bullet GCSS that shows information to the UAV pilot.
 
-The Bullet GCSS UI is a Progressive Web App (PWA), with means that it can both run directly on the SmartPhone Web Browser (Apple Safari, Google Chrome), or can be installed as an App on the SmartPhone home screen, and be used as any other regular App. It also works fine on computers.
+The Bullet GCSS UI is a Progressive Web App (PWA), with means that it can both run directly on the SmartPhone Web Browser (Apple Safari, Google Chrome), or can be installed as an App on the SmartPhone home screen, and be used as any other regular App. It also works fine on PC too (Windows, Mac, Linux).
+
+It works fine both on portrait mode (vertical screen) and landscape mode (horizontal screen). Works fine on every screen resolution and pixel ratios, and also works fine with non-rectangular screens (like the newer iPhones screens that has the sensors array taking the top part of the screen).
 
 ![Deploy BulletGCSS UI on FPV Sampa](https://github.com/danarrib/BulletGCSS/workflows/Deploy%20BulletGCSS%20UI%20on%20FPV%20Sampa/badge.svg)
 
@@ -95,9 +97,9 @@ The possible values are:
 * **RTH** - Return to home
 * **WP** - Waypoint mission mode
 
-This element also indicates if aircraft is armed or not. If it's **GREEN**, means that aircraft is armed.
+This element also indicates if aircraft is armed or not. If it's **GREEN**, means that aircraft is armed. If it is not armed, then this element is **WHITE**.
 
-Also, this element will indicate if aircraft is in failsafe state. If the element is blinking and alternating the flight mode with "!FS!", means that aircraft is in failsafe state.
+Also, this element will indicate if aircraft is in failsafe state or not. If the element is blinking and alternating the flight mode with "**!FS!**", means that aircraft is in failsafe state.
 
 #### UAV Location
 
@@ -142,7 +144,7 @@ Show the current draw of the aircraft. It's useful to see if aircraft is pulling
 
 #### mAh Used
 
-Show the used capacity of the battery.
+Shows the used capacity of the battery.
 
 #### Throttle
 
