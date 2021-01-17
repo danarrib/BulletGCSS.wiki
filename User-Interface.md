@@ -70,6 +70,8 @@ Means that there's some hardware error on the aircraft. Maybe a sensor is missin
 
 ### Information Panel
 
+![image](https://user-images.githubusercontent.com/17026744/104828080-48f57b80-5844-11eb-83ac-d61ee51a6231.png)
+
 Information panel gives you mostly TEXT information about aircraft status. There are some visual indications though.
 
 #### Callsign
