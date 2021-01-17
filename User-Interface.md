@@ -16,7 +16,8 @@ Screen is always divided into 4 main parts: The Status lights, the Information P
 Status lights tells the overall health of the system and aircraft. Each icon has meaning:
 
 #### Connection icon
-There are 4 possible states:
+
+Shows how is the connection between UI and Aircraft thru MQTT Broker. There are 4 possible states:
 
 Broken connection | Aircraft connection problem | Latency is too high | Connection ok
 -- | -- | -- | --
@@ -24,6 +25,7 @@ Broken connection | Aircraft connection problem | Latency is too high | Connecti
 Means that the UI is not connected to the MQTT Broker. Without this connection, UI cannot receive any messages from aicraft. You should fix it by making sure your SmartPhone is connected to the Internet and by reviewing the MQTT Broker settings. | Means that the UI is connected to the MQTT Broker, but it's not receiving any messages for more than 30 seconds. It usually means that the aircraft is not sending any messages (due lack of connectivity or some other problem). | Means that both UI and Aircraft are connected to the MQTT Broker, but messages are taking too long to arrive. The yellow icon will show up if the last message sent from aircraft is more than 10 seconds old. | Means that both UI and Aircraft are connected to the MQTT Broker and messages are arriving on time.
 
 #### Signal bars
+
 Show the signal strength of the aircraft onboard modem.
 
 Bad | Good | Excellent
@@ -33,41 +35,137 @@ Bad | Good | Excellent
 
 #### Radio controller signal strength
 
+Shows the radio control signal strength. There are 4 possible states:
+
+Broken | Bad | Poor | Ok
+-- | -- | -- | --
+<img src="https://user-images.githubusercontent.com/17026744/104827470-b7ced680-583c-11eb-96cd-0e4af5d37743.png" width="100"> | <img src="https://user-images.githubusercontent.com/17026744/104827466-b7364000-583c-11eb-97d0-bf8458f96c94.png" width="100"> | <img src="https://user-images.githubusercontent.com/17026744/104827473-b8676d00-583c-11eb-8662-351b72e67035.png" width="100"> | <img src="https://user-images.githubusercontent.com/17026744/104827472-b8676d00-583c-11eb-9069-3f7dd6c88e58.png" width="100">
+RSSI < 10%, very poor or no control at all | RSSI between 10% and 29%, bad radio control link, but still alive | RSSI between 30% and 49%, poor control link | RSSI above 50%, radio control link working fine
+
 #### Aircraft battery
+
+It's a 6-state indicator showing the remaining battery capacity. This is informed by Flight Controller.
+
+0% - 4% | 5% - 20% | 21% - 40% | 41% - 60% | 61% - 80% | 81% - 100%
+-- | -- | -- | -- | -- | --
+<img src="https://user-images.githubusercontent.com/17026744/104827562-b7830b00-583d-11eb-8f45-86f467e69955.png" width="100"> | <img src="https://user-images.githubusercontent.com/17026744/104827563-b7830b00-583d-11eb-889e-50521787b242.png" width="100"> | <img src="https://user-images.githubusercontent.com/17026744/104827564-b7830b00-583d-11eb-91d8-0fc30ee63eda.png" width="100"> | <img src="https://user-images.githubusercontent.com/17026744/104827565-b81ba180-583d-11eb-896c-360ce24da83d.png" width="100"> | <img src="https://user-images.githubusercontent.com/17026744/104827566-b81ba180-583d-11eb-8a47-78ee1cf28df4.png" width="100"> | <img src="https://user-images.githubusercontent.com/17026744/104827560-b651de00-583d-11eb-8930-82e9f54c2380.png" width="100">
 
 #### Aircraft GPS Health
 
+Shows the health of the aircraft GPS sensor. A bad GPS reception means that aircraft will not do autonomous flight properly, so it's a very important information.
+
+Broken | Bad | Poor | Good
+-- | -- | -- | --
+<img src="https://user-images.githubusercontent.com/17026744/104827632-9ff85200-583e-11eb-92cd-8f3cf97c6c5e.png" width="100"> | <img src="https://user-images.githubusercontent.com/17026744/104827631-9f5fbb80-583e-11eb-9e00-2936fdf7760c.png" width="100"> | <img src="https://user-images.githubusercontent.com/17026744/104827634-a090e880-583e-11eb-97d3-f9b02fc0ae7f.png" width="100"> | <img src="https://user-images.githubusercontent.com/17026744/104827633-a090e880-583e-11eb-806e-e187e01cca45.png" width="100">
+HDOP = 0 or > 5, means that there's no position at all | Less than 7 satellites, but there's 3D fix. It's flyable, but it's dangerously close to the unflyable edge. | Between 8 and 10 satellites, it's ok to fly, but precision can be not as great. | 11 sats or more, good GPS reception.
+
 #### Aircraft Hardware Health
+
+It's a two-state indicator that shows the overall aircraft health.
+
+Bad | Good
+-- | --
+<img src="https://user-images.githubusercontent.com/17026744/104827702-74299c00-583f-11eb-9ffd-33fb4d256c91.png" width="100"> | <img src="https://user-images.githubusercontent.com/17026744/104827701-73910580-583f-11eb-9c03-c7ec916f7f7e.png" width="100">
+Means that there's some hardware error on the aircraft. Maybe a sensor is missing or not powered, or some calibration that was not done properly. Aircraft probably will not arm on that condition. | Hardware health is good
 
 ### Information Panel
 
+Information panel gives you mostly TEXT information about aircraft status. There are some visual indications though.
+
 #### Callsign
+
+Callsign is the name of the aircraft, as it's defined on INAV. Aircraft will send the Callsign only each minute, so it may take up to 1 minute to this information appear on the screen.
 
 #### Mode
 
+It's the active flight mode. It tries to mimic the same flight mode OSD element of INAV. 
+
+The possible values are:
+* **MANU** - Manual mode
+* **ACRO** - Acrobatic mode
+* **ANGL** - Stabilized flight mode
+* **HOR** - Horizon flight mode
+* **A H** - Altitude Hold
+* **P H** - Position Hold
+* **P+AH** - Altitude and Position Hold
+* **CRS** - Cruise mode (Will keep the course)
+* **3CRS** - 3D Cruise mode (It'll keep the altitude and the course)
+* **RTH** - Return to home
+* **WP** - Waypoint mission mode
+
+This element also indicates if aircraft is armed or not. If it's **GREEN**, means that aircraft is armed.
+
+Also, this element will indicate if aircraft is in failsafe state. If the element is blinking and alternating the flight mode with "!FS!", means that aircraft is in failsafe state.
+
 #### UAV Location
+
+It's a PlusCode indicating the exact location of the aircraft. PlusCodes can be converted into GPS Coordinates. But you don't have too. Just click it and it'll open the Google Maps (or Apple Maps on iOS) and show the aircraft location in a way that you can make a route to it. Plus Codes are supported by Google maps, so you can type it directly on the search bar too.
 
 #### Home distance
 
+It's the distance between the home point and the aircraft.
+
 #### WP Mission
+
+I'll show the mission status, if there's a mission loaded.
+
+It shows the current waypoint and the total number of waypoints. Also, it'll be green if the mission is valid.
 
 #### GPS Status
 
+Show the GPS satellite count and the HDOP value.
+
+It also becomes green if there's a 3D fix, or red if there's no 3D fix.
+
 #### Battery Voltages
+
+Shows the total voltage of the aircraft battery pack, and the average cell voltage of the battery.
+It also changes the color based on battery capacity percentage informed by Flight Controller.
+
+* Less than 20% = Red
+* Between 21% and 60% = Yellow
+* More than 60% = Green
 
 #### RSSI
 
+Shows the Signal Strength of the Radio Control. It also changes the color based on the value.
+
+* Less than 20% = Red
+* Between 21% and 60% = Yellow
+* More than 60% = Green
+
 #### Amp Draw
+
+Show the current draw of the aircraft. It's useful to see if aircraft is pulling too much power from the battery.
 
 #### mAh Used
 
+Show the used capacity of the battery.
+
 #### Throttle
+
+Show the throttle percentage, it should match the throttle stick position.
+
+It also changes color indicating if flight controller is controlling the throttle (like on an automatic flight mode). When auto throttle is enabled, this element becomes yellow.
 
 #### Efficiency
 
+Shows the instantaneous efficiency of the aircraft (by default, mAh per Km). It's calculated by UI using the current speed and current amp draw, so this value may be a bit different from the one shown by INAV OSD.
+
 #### Azimuth / Elevation
 
+Show the Azimuth and Elevation to the aircraft.
+If the element is GREEN, it's showing the Azimuth and elevation from the USER to the Aircraft. It means that user can move freely and the element will recalculate the Azimuth and Elevation from user location. This information is only available if user granted location access to the UI.
+
+If the element is WHITE, it's showing the Azimuth and elevation from the HOME POINT to the Aircraft. It means that if user moves, element will not recalculate based on his/her location, it'll keep recalculating based only on the home point.
+
 #### Uptime / Flight time
+
+Both information keeps alternating if aircraft is not armed, but if aircraft is armed, only Flight time is shown.
+
+Uptime shows how much time the aircraft is powered on, and Flight time shows how much time aircraft is armed.
+
+Aircraft will update this timers only each minute, and UI will keep counting the time, so it may take up to 1 minute to this information appear on the screen.
 
 ### Map
 
