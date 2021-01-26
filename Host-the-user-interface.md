@@ -14,7 +14,7 @@ Every time the `master` branch is updated, GitHub publishes automatically on thi
 
 Bullet GCSS UI is a simple HTML page, with some Javascript files and libraries and some CSS files. It also has some images (mostly icons used on the UI).
 
-**There are no server side programs** on Bullet GCSS UI. The only "server" needed is the MQTT Broker, which usually is not hosted together with the UI.
+**There is only one server side program** on Bullet GCSS UI. It's a reverse proxy for API calls (`proxy.php`) to avoid [CORS](https://developer.mozilla.org/en-US/docs/Web/HTTP/CORS) warnings on the Web Browser. It's used only for the "Terrain elevation" fetch feature of Waypoints mission. If no server-side processing is available, Bullet GCSS will work just fine, only this feature will be missing.
 
 So, basically, **any web hosting** will be able to host Bullet GCSS UI. There are lots of free and paid hosting companies out there for you to choose.
 
