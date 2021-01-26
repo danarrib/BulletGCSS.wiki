@@ -36,9 +36,7 @@ Then, the firmware sends this data to a MQTT Broker on the Internet. This Broker
 
 ![image](https://user-images.githubusercontent.com/17026744/104504209-dd4fac00-55c0-11eb-9bea-d836f33aff80.png)
 
-The UI is a single HTML page, that can be hosted on any web server. It doesn't require any special server side structure, there are no database, no server side scripts or programs, just a simple basic web server will be enough. If running on a PC, you can just open the HTML directly, without hosting it on any server.
-
-This page has an EFIS (Electronic Flight Instrument System), a map and an information panel. Page works fine both on portait and landscape modes, and works fine with non-rectangular screens as well.
+The UI is a single HTML page, that can be hosted on any web server. This page has an EFIS (Electronic Flight Instrument System), a map and an information panel. Page works fine both on portait and landscape modes, and works fine with non-rectangular screens as well.
 
 The UI fetch all the information from the same MQTT Broker that modem uses to send the data, using WebSockets.
 
