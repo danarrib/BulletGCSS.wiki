@@ -2,7 +2,8 @@
 
 **Bullet GCSS is a high caliber ground control station system designed for the 21st century lifestyle.**
 
-[Thread on RCGroups](https://www.rcgroups.com/forums/showthread.php?3804715-Bullet-GCSS-Semi-asynchronous-internet-based-ground-control-station-system)
+* [Thread on RCGroups](https://www.rcgroups.com/forums/showthread.php?3804715-Bullet-GCSS-Semi-asynchronous-internet-based-ground-control-station-system)
+* [Official group on Telegram](https://t.me/bulletgcss)
 
 ## Welcome to the Bullet GCSS wiki!
 
