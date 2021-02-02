@@ -10,7 +10,7 @@ You can use [Bullet GCSS directly from FPV Sampa Website](https://bulletgcss.fpv
 
 ## User Interface components
 
-Screen is always divided into 4 main parts: The Status lights, the Information Panel, the Map and the EFIS (Electronic Flight Information System). It's important that you learn how every of this parts works to enjoy all the Bullet GCSS capabilities.
+Screen is always divided into 4 main parts: The Status lights, the Information Panel, the Map and the EFIS PFD (Electronic Flight Information System Primary Flight Display). It's important that you learn how every of this parts works to enjoy all the Bullet GCSS capabilities.
 
 ### Status lights
 ![Status lights](https://user-images.githubusercontent.com/17026744/104824192-8cdd8600-582e-11eb-8221-e864b34b33db.png)
@@ -202,11 +202,11 @@ Shows the user location and heading on the map.
 
 Shows the aircraft location and heading on the map.
 
-### EFIS
+### EFIS PFD
 
 ![image](https://user-images.githubusercontent.com/17026744/104850854-450f3b00-58d0-11eb-8e4b-22d5e69e6a59.png)
 
-The Electronic Flight Information System shows the aircraft most important attitude information.
+The Electronic Flight Information System Primary Flight Display shows the aircraft most important attitude information.
 
 #### Artificial Horizon
 
