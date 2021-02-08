@@ -218,7 +218,7 @@ Shows the aircraft location and heading on the map.
 
 ### EFIS PFD
 
-![image](https://user-images.githubusercontent.com/17026744/104850854-450f3b00-58d0-11eb-8e4b-22d5e69e6a59.png)
+![image](https://user-images.githubusercontent.com/17026744/107280325-f8ce9b00-6a36-11eb-9440-b5391455d8b4.png)
 
 The Electronic Flight Information System Primary Flight Display shows the aircraft most important attitude information.
 
@@ -226,9 +226,15 @@ The Electronic Flight Information System Primary Flight Display shows the aircra
 
 #### Ground Speed
 
+The bar on the left-hand side of the EFIS is a Ground Speed indicator. It shows the speed using the unit set on the UI settings page. The default is "Km/h".
+
 #### Altitude
 
+The bar on the right-hand side of the EFIS is a Altitude indicator. The altitude is informed by INAV and is in relation to the home point altitude. It show the altitude using the unit set on the UI settings page. The default unit is meters (up to 1000 meters), then kilometers.
+
 #### Vertical Speed
+
+The gauge on the right-most side of the EFIS is a vertical speed indicator. The needle will indicate the vertical speed of the aircraft. The default measurement unit of this instrument is meters per second, but it can be changed on the UI settings screen.
 
 #### Course
 
