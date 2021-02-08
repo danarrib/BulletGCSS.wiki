@@ -224,6 +224,8 @@ The Electronic Flight Information System Primary Flight Display shows the aircra
 
 #### Artificial Horizon
 
+Is an attitude indicator, a flight instrument that informs the pilot of the aircraft orientation relative to Earth's horizon, and gives an indication of orientation changes. Attitude is always presented to users in the unit degrees (°).
+
 #### Ground Speed
 
 The bar on the left-hand side of the EFIS is a Ground Speed indicator. It shows the speed using the unit set on the UI settings page. The default is "Km/h".
@@ -238,11 +240,21 @@ The gauge on the right-most side of the EFIS is a vertical speed indicator. The 
 
 #### Course
 
+The bottom-most ruler bar is the course indicator. It will show the direction that aircraft is flying to.
+
 ### Settings Menu
+
+If the small white gear icon on the top of the screen is clicked or tapped, it'll open a menu with some options and tools. All settings changed here are saved on the device, so next time you open the app, it'll remember the settings.
 
 #### Broker Settings
 
+It allows user to set up the MQTT Broker details, such as host, port, topic, username and password.
+
 #### UI Settings
+
+Allow user to set the units of measurement for every aspect of the UI. Speed, Altitude, Distance, Current, Power, etc.
+
+It allows user to choose the Terrain elevation data provider. The default provider is "Open Topo Data (Direct)", which works best, but there are other two options in the case of this primary method doesn't work.
 
 #### Keep screen Awake
 
@@ -250,13 +262,10 @@ When used, it'll keep the Smartphone screen awake and make it never dim or turn 
 
 This feature doesn't work so well on Apple devices (iPhones and iPads). So it's advised to set the display to Never sleep when using Bullet GCSS. Open the "Settings" app, tap "Screen and Brightness", and then "Auto-Lock". Set it to "Never".
 
-#### Mission Planner
-
-#### Send command to UAV
-
 #### Refresh App
 
-#### Install on home screen
+It'll reload the app. Useful when a new version is deployed and you want to get it. Usually the app updates by itself, but if you're using it while a new version is released, then you'll need to use this option to get the new version.
 
+#### Save log file
 
-
+When used, this option will create a TXT file with all MQTT messages received by the app. It's useful to detect problems and to ask for support. It'll be used to "replay" a session in the future, then a log replayer is released.
