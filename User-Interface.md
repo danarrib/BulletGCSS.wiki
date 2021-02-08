@@ -85,12 +85,12 @@ Callsign is the name of the aircraft, as it's defined on INAV. Aircraft will sen
 It's the active flight mode. It tries to mimic the same flight mode OSD element of INAV. 
 
 The possible values are:
-* **MANU** - Manual mode
+* **MANUAL** - Manual mode
 * **ACRO** - Acrobatic mode
-* **ANGL** - Stabilized flight mode
-* **HOR** - Horizon flight mode
-* **A H** - Altitude Hold
-* **P H** - Position Hold
+* **ANGLE** - Stabilized flight mode
+* **HORIZON** - Horizon flight mode
+* **ALT H** - Altitude Hold
+* **POS H** - Position Hold
 * **P+AH** - Altitude and Position Hold
 * **CRS** - Cruise mode (Will keep the course)
 * **3CRS** - 3D Cruise mode (It'll keep the altitude and the course)
@@ -171,17 +171,29 @@ Uptime shows how much time the aircraft is powered on, and Flight time shows how
 
 Aircraft will update this timers only each minute, and UI will keep counting the time, so it may take up to 1 minute to this information appear on the screen.
 
+#### Status messages
+
+The bottom-most element is a space for text messages. It tries to emulate the same element on the INAV OSD, showing messages to the user regarding flight status. Some of the messages that it'll show are:
+
+* MQTT Broker not connected
+* Last message: (time) - It'll show when there are more than 5 seconds without messages from the aircraft
+* En route to home
+* En route to WP [currentWp] / [WpCount]
+* Landing
+* Emergency landing
+* !RX RC Link lost!
+
 ### Map
 
 The map takes a big portion of the screen. On the map, you can see:
 
-![Map](https://user-images.githubusercontent.com/17026744/104850821-12654280-58d0-11eb-9d26-77285d12d1cd.png)
+![Map](https://user-images.githubusercontent.com/17026744/107228817-d8cdb600-69fb-11eb-8702-3daed511abba.png)
 
 #### Home point
 
 <img src="https://user-images.githubusercontent.com/17026744/104850455-f8c2fb80-58cd-11eb-87c0-18ddc5ba7627.png" width="100">
 
-The little green house icon is the home point location (as set by INAV).
+The little green house icon is the home point location (as set by INAV). Next to it, it's the altitude in relation to mean sea level (MSL).
 
 #### Mission Waypoints
 
@@ -190,11 +202,13 @@ Grey | Green | Blue
 <img src="https://user-images.githubusercontent.com/17026744/104850395-9407a100-58cd-11eb-9d9a-0d70440faadb.png" width="100"> | <img src="https://user-images.githubusercontent.com/17026744/104850396-9407a100-58cd-11eb-8fb4-205e38a1cd3d.png" width="100"> | <img src="https://user-images.githubusercontent.com/17026744/104850394-92d67400-58cd-11eb-9883-e3fb6c0fbd6e.png" width="100">
 Past waypoints | Current waypoint | Next waypoints
 
+Each waypoint will also have some text next to it, indicating the Elevation (the ground altitude in relation to mean sea level), the Waypoint altitude (set by the mission on INAV), and the calculated aircraft altitude of the waypoint in relation to the ground.
+
 #### User location
 
 <img src="https://user-images.githubusercontent.com/17026744/104850729-9a971800-58cf-11eb-8df2-dbd8d31242d2.png" width="100">
 
-Shows the user location and heading on the map.
+Shows the user location and heading on the map. It'll show only if you allowed the web browser to use your location.
 
 #### Aircraft
 
@@ -222,7 +236,13 @@ The Electronic Flight Information System Primary Flight Display shows the aircra
 
 #### Broker Settings
 
+#### UI Settings
+
 #### Keep screen Awake
+
+When used, it'll keep the Smartphone screen awake and make it never dim or turn off. Bullet GCSS needs the screen to be lit all the time, otherwise the Browser will not receive the messages from the aircraft.
+
+This feature doesn't work so well on Apple devices (iPhones and iPads). So it's advised to set the display to Never sleep when using Bullet GCSS. Open the "Settings" app, tap "Screen and Brightness", and then "Auto-Lock". Set it to "Never".
 
 #### Mission Planner
 
