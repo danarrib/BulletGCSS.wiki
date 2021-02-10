@@ -11,6 +11,16 @@ Bullet GCSS was designed to work with [INAV](https://github.com/iNavFlight/inav)
 
 Bullet GCSS do not provide any flying capabilities to the aircraft, this is the role of the Flight Controller. Bullet GCSS, however, keeps an active communication channel to the Flight Controller, so they can exchange telemetry data and commands.
 
+The flight controller must have a free UART so you can wire the modem to it.
+
+If you don't have a Flight Controller, or the flight controller you have doesn't has spare UARTs, I can recommend you to use one of the following ones:
+
+* [Matek F405-Wing](https://www.banggood.com/custlink/mGKhPAPapj) - Nice flight controller for fixed-wing aircraft. 5 UARTs, Beefy BEC for servos and electronics, OSD and really good price.
+* [Matek F765-Wing](https://www.banggood.com/custlink/mKGYIe3k51) - Ideal for fixed-wing aircraft. Lots of processing power, 7 UARTs, 12 PWM outputs, Beefy BEC for servos and electronics and OSD. A bit expensive tho.
+* [Matek F405-SE](https://www.banggood.com/custlink/m3KdI6DzZr) - Nice All-in-one flight controller for multirotor aircraft if you're using standalone ESCs. 6 UARTs, 9 PWM outputs. It'll require you to use a separate BEC for the modem device.
+* [Matek F405-STD](https://www.banggood.com/custlink/vDKYSaEkR3) - Works for both multirotor and fixed wing aircraft and requires an external 5V power supply. But it's super cheap and reliable. 5 UARTs, 7 PWM outputs, OSD. If using it on a Fixed wing aircraft, you can pair with a [Matek FCHUB-W PDB](https://www.banggood.com/custlink/vGm3D7af8A), and it'll have plenty of power for servos, modem and electronics.
+* [Matek F722-MiniSE](https://www.banggood.com/custlink/vK3YSBvUSQ) - Ideal for multirotor aircraft with 4-in-1 ESCs. 5 UARTs, 8 PWM outputs, OSD and plenty of processing power. You'll need a dedicated 5V regulator for the modem device tho.
+
 ## TTGO T-Call Board
 
 ![image](https://user-images.githubusercontent.com/17026744/104070497-c63a4400-51e5-11eb-8bb7-102ff29219f4.png)
