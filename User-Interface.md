@@ -1,6 +1,8 @@
 The User Interface (UI) is the part of Bullet GCSS that shows information to the UAV pilot.
 
-The Bullet GCSS UI is a Progressive Web App (PWA), with means that it can both run directly on the SmartPhone Web Browser (Apple Safari, Google Chrome), or can be installed as an App on the SmartPhone home screen, and be used as any other regular App. It also works fine on PC too (Windows, Mac, Linux).
+The Bullet GCSS UI is a Progressive Web App (PWA), with means that it can both run directly on the SmartPhone Web Browser (Apple Safari, Google Chrome), or can be installed as an App on the SmartPhone home screen, and be used as any other regular App. [This is how to do it](https://github.com/danarrib/BulletGCSS/wiki/How-to-install-Bullet-GCSS-on-SmartPhone). 
+
+It also works fine on PC too (Windows, Mac, Linux).
 
 It works fine both on portrait mode (vertical screen) and landscape mode (horizontal screen). Works fine on every screen resolution and pixel ratios, and also works fine with non-rectangular screens (like the newer iPhones screens that has the sensors array taking the top part of the screen).
 
