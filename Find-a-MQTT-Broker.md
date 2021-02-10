@@ -61,7 +61,7 @@ You're highly encouraged to do so. You can subscribe to any service provider tha
 
 > *** This numbers refers to the default settings of Bullet GCSS (1 message per second). This is an incredible low number of messages. MQTT protocol is designed to handle millions of messages per minute.
 
-Bullet GCSS doesn't sends ANY data outside the UI. So you don't need to worry about it sending your connection details to anyone.
+Bullet GCSS doesn't sends your connection details outside the UI. So you don't need to worry about it sending your connection details to anyone.
 
 ## How to find MQTT providers?
 
