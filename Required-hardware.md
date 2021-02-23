@@ -1,6 +1,7 @@
 In order to use Bullet GCSS, you'll need:
 * An aircraft with an INAV-compatible flight controller board
-* A TTGO T-Call Board and a SIM-Card with a data plan
+* A TTGO T-Call Board, OR a TTGO T-PCIE Board with a SIM7600 module
+* A SIM-Card with a data plan for the modem
 * A SmartPhone or a computer with Internet connection
 
 ## Aircraft
@@ -21,17 +22,36 @@ If you don't have a Flight Controller, or the flight controller you have doesn't
 * [Matek F405-STD](https://www.banggood.com/custlink/vDKYSaEkR3) - Works for both multirotor and fixed wing aircraft and requires an external 5V power supply. But it's super cheap and reliable. 5 UARTs, 7 PWM outputs, OSD. If using it on a Fixed wing aircraft, you can pair with a [Matek FCHUB-W PDB](https://www.banggood.com/custlink/vGm3D7af8A), and it'll have plenty of power for servos, modem and electronics.
 * [Matek F722-MiniSE](https://www.banggood.com/custlink/vK3YSBvUSQ) - Ideal for multirotor aircraft with 4-in-1 ESCs. 5 UARTs, 8 PWM outputs, OSD and plenty of processing power. You'll need a dedicated 5V regulator for the modem device tho.
 
-## TTGO T-Call Board
+## Modem board
 
+There are Two Modem boards supported by Bullet GCSS, both boards are based on the ESP32 microcontroller, the difference between them is the cellular modem.
+
+The ESP32 is a 32-bit dual-core microcontroller that works at 240Mhz and has 4MB of Flash memory and 8MB of RAM. It also has onboard WiFi and Bluetooth LE.
+
+### TTGO T-Call Board
 ![image](https://user-images.githubusercontent.com/17026744/104070497-c63a4400-51e5-11eb-8bb7-102ff29219f4.png)
 
 It's an inexpensive prototyping device that contains an ESP32 MCU (Microcontroller Unit), a SIM800L GPRS Modem, and all the necessary electronics and connections to make this two main components work together.
 
-The ESP32 is a 32-bit dual-core microcontroller that works at 240Mhz and has 4MB of Flash memory and 8MB of RAM. It also has onboard WiFi and Bluetooth LE.
-
 SIM800L is a Quad-band GPRS Modem, capable of connecting to a cellular network at 850, 900, 1800 or 1900 Mhz frequencies. It's a 2G modem, so be aware of that. Most countries in the world still supports 2G cellular communications, but it's fading away, so check if there's 2G coverage where you're planning to use it.
 
 [You can buy a TTGO T-Call board using this link](https://www.banggood.com/custlink/DDvySdDajK).
+
+### TTGO T-PCIE Board + SIM7600 module
+
+It's a slightly more expensive prototyping device that contains an ESP32 MCU, and a PCIE slot that can receive a modem module. It works over both 2G and 4G networks, and is a bit bigger and heavier than the previous board.
+
+You have to buy both the TTGO T-PCIE and the SIM7600 module separately. They usually are NOT sold in bundles.
+
+Bullet GCSS is compatible with SIM7600-series modules ONLY.
+
+You have to pay attention on the module that you'll buy, because they are different depending on the region that you plan to use:
+* **SIM7600SA** for South America, New Zealand and Australia
+* **SIM7600A** for North America
+* **SIM7600E** for Europe, Middle-east, Africa, Korea and Thailand
+* **SIM7600JC** for Japan
+
+[You can buy a TTGO T-PCIE board and it's module using this link](https://www.banggood.com/custlink/K3vdZaFKHl).
 
 ## SmartPhone or Computer
 
