@@ -25,7 +25,9 @@ There are two fundamental parts on Bullet GCSS: The **Modem** and the **User Int
 #### Modem
 <img src="https://user-images.githubusercontent.com/17026744/103963263-8fa5f000-5137-11eb-8240-86cc32e3aefc.png" alt="Bullet GCSS banner" width="35%" align="right" />
 
-Modem is a **[TTGO T-Call Board](https://www.banggood.com/custlink/DDvySdDajK)**. It's a prototyping single board that contains an ESP32 Microcontroller Unit (MCU) and a SIM800L module, which is a GPRS Modem.
+Modem can be a **[TTGO T-Call Board](https://www.banggood.com/custlink/DDvySdDajK)** or a **[TTGO T-PCIE Board with a SIM7600 Module](https://www.banggood.com/custlink/K3vdZaFKHl)**. Both are prototyping boards that contains an ESP32 Microcontroller Unit (MCU). The T-Call board contains a SIM800L module, which is a GPRS (2G) Modem, and the T-PCIE Board uses a SIM7600 module, which is a LTE (4G) Modem.
+
+Both boards will work just fine. The difference between them is that the SIM800L works only on 2G networks and is cheaper, while the SIM7600 works over 4G networks and is more expensive and a bit bigger and heavier.
 
 The board must be connected to the Flight Controller board (running [INAV](https://github.com/iNavFlight/inav)), on any available UART, using MSP protocol.
 
