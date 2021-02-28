@@ -39,6 +39,8 @@ SIM800L is a Quad-band GPRS Modem, capable of connecting to a cellular network a
 
 ### TTGO T-PCIE Board + SIM7600 module
 
+![TTGO T-PCIE SIM7600](https://user-images.githubusercontent.com/17026744/109437479-b976e700-7a03-11eb-8e28-f91e23004b20.png)
+
 It's a slightly more expensive prototyping device that contains an ESP32 MCU, and a PCIE slot that can receive a modem module. It works over both 2G and 4G networks, and is a bit bigger and heavier than the previous board.
 
 You have to buy both the TTGO T-PCIE and the SIM7600 module separately. They usually are NOT sold in bundles.
