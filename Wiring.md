@@ -1,4 +1,4 @@
-The TTGO T-Call board must be connected to the Flight Controller on the aircraft in order to Bullet GCSS work.
+The modem board must be connected to the Flight Controller on the aircraft in order to Bullet GCSS work.
 
 ## Choosing a Free UART on the Flight Controller
 
@@ -8,13 +8,17 @@ Flight Controller must have a free UART to receive the modem module. This UART m
 
 On this example, the modem module will be wired to the UART1 (TX1 and RX1 pins on the Flight Controller).
 
-## Wiring the module to the Flight Controller
+## Wiring the modem module to the Flight Controller
 
-Now you have to connect wires (by soldering or using pin headers) between the Flight Controller and the T-Call board.
+Now you have to connect wires (by soldering or using pin headers) between the Flight Controller and the Modem board.
 
+### TTGO T-Call Board (SIM800L)
 ![MatekF405-Wing-Wiring-Diagram](https://user-images.githubusercontent.com/17026744/104481981-27c32f80-55a5-11eb-909c-f26be8403843.jpg)
 
-On this example, T-Call board is wired to a Matek F405-Wing Flight Controller using UART1.
+### TTGO T-PCIE Board (SIM7600)
+![MatekF405-Wing-Wiring-Diagram2](https://user-images.githubusercontent.com/17026744/109437905-3f942d00-7a06-11eb-963f-795ed496e8ef.jpg)
+
+On this examples, modem boards are wired to a Matek F405-Wing Flight Controller using UART1.
 
 - Pin 19 from module connects to the TX1 pin on the Flight controller
 - Pin 18 from module connects to the RX1 pin on the FC
@@ -28,9 +32,9 @@ If you choose another UART instead the UART1, you need to change the pins to the
 
 ## Considerations about power
 
-The TTGO T-Call module draws a considerable amount of power when transmitting thru the 2G cellular network. It can draw up to 2 amps during the transmission. **It WILL NOT WORK if powered only by the USB connection**. So if it's not working on your bench tests, be aware of that.
+Both TTGO T-Call and TTGO T-PCIE modules draws a considerable amount of power when transmitting thru the cellular network. It can draw up to 2 amps during the transmission. **It WILL NOT WORK if powered only by the USB connection**. So if it's not working on your bench tests, be aware of that.
 
-WiFi works fine by USB power, so it's ok for bench tests. Only the 2G modem requires more power.
+WiFi works fine by USB power, so it's ok for bench tests. Only the cellular modem requires more power.
 
 That's why it's important to connect a good power source for it. Matek F405-Wing has a beefy 5V power regulator, so it will power the module without any problems as long as there isn't any other power-hungry device connected to this same 5V line.
 
@@ -42,7 +46,7 @@ Another solution is to use another battery just for the module. It has a 1S batt
 
 ![Battery-power-TTGO-T-Call](https://user-images.githubusercontent.com/17026744/104490830-20555380-55b0-11eb-9d97-3cc9a9bb45a0.jpg)
 
-The TTGO T-Call board even has a power management circuit! So you can charge its battery using the USB-C connector. It also provides over-charge and over-discharge protection for the battery. 
+Both TTGO boards has a power management circuit! So you can charge its battery using the USB-C connector. It also provides over-charge and over-discharge protection for the battery. 
 
 But be advised: **Bullet GCSS DOES NOT HANDLE ANY BATTERY ASPECT**. There's no code that interacts with the IP5306 or AXP192 power management chips on Bullet GCSS. It may be added on the future, depending on user requests. But for now, the best way to power the board is by an external 5V voltage regulator.
 
