@@ -55,6 +55,8 @@ You have to pay attention on the module that you'll buy, because they are differ
 
 [You can buy a TTGO T-PCIE board and it's module using this link](https://www.banggood.com/custlink/K3vdZaFKHl).
 
+> Note: This modules comes with the proper cellphone network antenna and a GNSS (GPS) antenna too. The GPS antenna is NOT used by Bullet GCSS for now, so you don't need to use it. But keep it in a safe place because Bullet GCSS can start using it someday.
+
 ## SmartPhone or Computer
 
 The best way to use the Bullet GCSS is on the SmartPhone. It's convenient to have a small screen near the control radio, so the pilot can easily see the telemetry data from the aircraft. SmartPhone also provides it's own location to the Bullet GCSS. A computer is bucky and a lot more difficult to deal piece of hardware, specially at a remote location without grid power and internet connection.
