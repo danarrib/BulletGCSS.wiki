@@ -23,7 +23,7 @@ Latency will depend mostly on the update frequency. For the default 1Hz setting,
 There are two fundamental parts on Bullet GCSS: The **Modem** and the **User Interface (UI)**.
 
 #### Modem
-<img src="https://user-images.githubusercontent.com/17026744/103963263-8fa5f000-5137-11eb-8240-86cc32e3aefc.png" alt="Bullet GCSS banner" width="35%" align="right" />
+![TTGO T-Call and T-PCIE boards](https://user-images.githubusercontent.com/17026744/109437357-41a8bc80-7a03-11eb-9e79-1fe1f83f642a.png)
 
 Modem can be a **[TTGO T-Call Board](https://www.banggood.com/custlink/DDvySdDajK)** or a **[TTGO T-PCIE Board with a SIM7600 Module](https://www.banggood.com/custlink/K3vdZaFKHl)**. Both are prototyping boards that contains an ESP32 Microcontroller Unit (MCU). The T-Call board contains a SIM800L module, which is a GPRS (2G) Modem, and the T-PCIE Board uses a SIM7600 module, which is a LTE (4G) Modem.
 
