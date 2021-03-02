@@ -65,4 +65,4 @@ If you need to use the computer anyway, there's no problem. Bullet GCSS will wor
 
 Any Android SmartPhone or iPhone should work just fine with Bullet GCSS. The user interface is built in pure HTML5, and it opens inside the Web Browser just as any other regular website. It may be a bit CPU-heavy since it renders a map and a EFIS on the Browser, but it should not be a problem to any modern device (from the last ~4 years).
 
-![iphone_horizontal](https://user-images.githubusercontent.com/17026744/104070702-43fe4f80-51e6-11eb-94ed-70e88d01d129.png)
+![iphone-horizontal](https://user-images.githubusercontent.com/17026744/109589772-9e7ea280-7ae9-11eb-8709-5b2be365015f.png)
