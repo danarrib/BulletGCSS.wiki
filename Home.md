@@ -11,7 +11,7 @@ Bullet GCSS is a semi-asynchronous internet-based ground control station system 
 
 **It's semi-asynchronous**, because it relies on the MQTT messaging protocol. Aircraft sends telemetry messages to a MQTT Broker on the Internet on a regular interval (default is 1 message per second). And the MQTT Broker sends this messages to the User Interface, which can be a SmartPhone or a PC connected to the Internet.
 
-**It's internet-based**, because it uses a GPRS modem to send the messages over the Internet using the 2G cellular network. Messages sent by the aircraft has, on average, 60 bytes, which means that on the default 1Hz message frequency, a one hour flight should spend less than 300 kilobytes from your data plan.
+**It's internet-based**, because it uses a GPRS or LTE modem to send the messages over the Internet using the 2G/3G/4G cellular network. Messages sent by the aircraft has, on average, 60 bytes, which means that on the default 1Hz message frequency, a one hour flight should spend less than 300 kilobytes from your data plan.
 
 ### But how about the latency?
 
