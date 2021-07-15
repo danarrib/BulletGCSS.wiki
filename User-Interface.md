@@ -10,6 +10,12 @@ It works fine both on portrait mode (vertical screen) and landscape mode (horizo
 
 You can use [Bullet GCSS directly from FPV Sampa Website](https://bulletgcss.fpvsampa.com), or you can download it and [host on your own Web server](https://github.com/danarrib/BulletGCSS/wiki/Host-the-user-interface).
 
+> **Note for Mozilla Firefox users with self-hosted Mosquitto MQTT Broker**
+> Mozilla Firefox sometimes has problems to validate the SSL certificate. To fix this:
+> 1. Open Firefox and type `about:config` on it's address bar
+> 2. Find the key `network.http.spdy.websockets` and set it to `false`
+> 3. Restart Firefox
+
 ## User Interface components
 
 Screen is always divided into 4 main parts: The Status lights, the Information Panel, the Map and the EFIS PFD (Electronic Flight Information System Primary Flight Display). It's important that you learn how every of this parts works to enjoy all the Bullet GCSS capabilities.
